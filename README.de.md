@@ -21,6 +21,9 @@ Hauptgrund für diese Integration: der **Hygienezähler von Miele-Waschmaschinen
 | Betriebsstunden | `19` (kumuliert) |
 | Energie gesamt | `1` (Wh, Anzeige in kWh) |
 | Wasser gesamt | `2` (ml, Anzeige in l) |
+| Energie vorheriger Lauf | `3` (Wh, Anzeige in kWh): Verbrauch des vorletzten Laufs (oder des letzten mit Verzögerung) |
+| Wasser vorheriger Lauf | `4` (ml, Anzeige in l) |
+| Wert 6, Wert 28 | `6` (aktuell), `28` (kumuliert): Bedeutung unbekannt, Diagnose, standardmäßig ausgeblendet (wird aufgezeichnet) |
 
 ## Voraussetzungen
 

@@ -26,11 +26,33 @@
   },
   "entity": {
     "sensor": {
-      "hygiene_counter": { "name": "Hygiene counter" },
-      "hygiene_limit": { "name": "Hygiene limit" },
-      "operating_hours": { "name": "Operating hours" },
-      "energy_total": { "name": "Energy total" },
-      "water_total": { "name": "Water total" }
+      "hygiene_counter": {
+        "name": "Hygiene counter"
+      },
+      "hygiene_limit": {
+        "name": "Hygiene limit"
+      },
+      "operating_hours": {
+        "name": "Operating hours"
+      },
+      "energy_total": {
+        "name": "Energy total"
+      },
+      "water_total": {
+        "name": "Water total"
+      },
+      "energy_previous_run": {
+        "name": "Energy previous run"
+      },
+      "water_previous_run": {
+        "name": "Water previous run"
+      },
+      "value_6": {
+        "name": "Value 6"
+      },
+      "value_28": {
+        "name": "Value 28"
+      }
     }
   }
 }

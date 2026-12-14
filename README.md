@@ -21,6 +21,9 @@ The main reason for this integration: the **hygiene counter of Miele washing mac
 | Operating hours | `19` (cumulated) |
 | Energy total | `1` (Wh, shown in kWh) |
 | Water total | `2` (ml, shown in l) |
+| Energy previous run | `3` (Wh, shown in kWh): consumption of the run before the last one (or the last one with a delay) |
+| Water previous run | `4` (ml, shown in l) |
+| Value 6, Value 28 | `6` (current), `28` (cumulated): meaning unknown, diagnostic, hidden by default (still recorded) |
 
 ## Requirements
 

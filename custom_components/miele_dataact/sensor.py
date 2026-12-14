@@ -83,6 +83,44 @@ SENSORS: tuple[MieleStatisticDescription, ...] = (
         suggested_display_precision=0,
         convert=lambda v: round(v / 1000, 3),  # ml -> l
     ),
+    MieleStatisticDescription(
+        key="energy_previous_run",
+        translation_key="energy_previous_run",
+        group="currentValues",
+        value_id=3,
+        native_unit_of_measurement=UnitOfEnergy.KILO_WATT_HOUR,
+        device_class=SensorDeviceClass.ENERGY,
+        state_class=SensorStateClass.MEASUREMENT,
+        suggested_display_precision=2,
+        convert=lambda v: round(v / 1000, 3),  # Wh -> kWh
+    ),
+    MieleStatisticDescription(
+        key="water_previous_run",
+        translation_key="water_previous_run",
+        group="currentValues",
+        value_id=4,
+        native_unit_of_measurement=UnitOfVolume.LITERS,
+        device_class=SensorDeviceClass.WATER,
+        state_class=SensorStateClass.MEASUREMENT,
+        suggested_display_precision=1,
+        convert=lambda v: round(v / 1000, 3),  # ml -> l
+    ),
+    MieleStatisticDescription(
+        key="value_6",
+        translation_key="value_6",
+        group="currentValues",
+        value_id=6,
+        entity_category=EntityCategory.DIAGNOSTIC,
+        entity_registry_visible_default=False,
+    ),
+    MieleStatisticDescription(
+        key="value_28",
+        translation_key="value_28",
+        group="cumulatedValues",
+        value_id=28,
+        entity_category=EntityCategory.DIAGNOSTIC,
+        entity_registry_visible_default=False,
+    ),
 )
 
 
