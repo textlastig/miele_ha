@@ -4,10 +4,10 @@
   "codeowners": ["@textlastig"],
   "config_flow": true,
   "dependencies": ["application_credentials"],
-  "documentation": "https://github.com/textlastig/miele_dataact_ha",
+  "documentation": "https://github.com/textlastig/miele_ha",
   "integration_type": "hub",
   "iot_class": "cloud_polling",
-  "issue_tracker": "https://github.com/textlastig/miele_dataact_ha/issues",
+  "issue_tracker": "https://github.com/textlastig/miele_ha/issues",
   "requirements": [],
   "version": "0.1.0"
 }
