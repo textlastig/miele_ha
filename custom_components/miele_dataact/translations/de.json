@@ -1,0 +1,46 @@
+{
+  "config": {
+    "step": {
+      "pick_implementation": {
+        "title": "Anmeldeverfahren wählen"
+      },
+      "reauth_confirm": {
+        "title": "Erneut anmelden",
+        "description": "Die Miele-Anmeldung ist abgelaufen. Bitte erneut anmelden."
+      }
+    },
+    "abort": {
+      "already_configured": "Das Miele-Konto ist bereits eingerichtet.",
+      "reauth_successful": "Erneute Anmeldung erfolgreich.",
+      "missing_configuration": "Zuerst Client-ID und Secret von developer.miele.com unter Anwendungsanmeldedaten eintragen.",
+      "authorize_url_timeout": "Zeitüberschreitung beim Erzeugen der Anmeldeadresse.",
+      "no_url_available": "Keine Adresse verfügbar.",
+      "oauth_error": "Ungültige Token-Daten erhalten.",
+      "oauth_failed": "Fehler beim Abrufen des Zugriffstokens.",
+      "oauth_timeout": "Zeitüberschreitung beim Abrufen des Tokens.",
+      "oauth_unauthorized": "Anmeldung beim Abrufen des Tokens abgelehnt."
+    },
+    "create_entry": {
+      "default": "Anmeldung erfolgreich."
+    }
+  },
+  "entity": {
+    "sensor": {
+      "hygiene_counter": {
+        "name": "Hygienezähler"
+      },
+      "hygiene_limit": {
+        "name": "Hygieneschwelle"
+      },
+      "operating_hours": {
+        "name": "Betriebsstunden"
+      },
+      "energy_total": {
+        "name": "Energie gesamt"
+      },
+      "water_total": {
+        "name": "Wasser gesamt"
+      }
+    }
+  }
+}
