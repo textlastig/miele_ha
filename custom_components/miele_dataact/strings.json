@@ -42,10 +42,10 @@
         "name": "Water total"
       },
       "energy_previous_run": {
-        "name": "Energy previous run"
+        "name": "Energy last run"
       },
       "water_previous_run": {
-        "name": "Water previous run"
+        "name": "Water last run"
       },
       "value_6": {
         "name": "Value 6"

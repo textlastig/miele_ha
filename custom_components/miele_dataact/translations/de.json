@@ -42,10 +42,10 @@
         "name": "Wasser gesamt"
       },
       "energy_previous_run": {
-        "name": "Energie vorheriger Lauf"
+        "name": "Energie letzter Lauf"
       },
       "water_previous_run": {
-        "name": "Wasser vorheriger Lauf"
+        "name": "Wasser letzter Lauf"
       },
       "value_6": {
         "name": "Wert 6"
